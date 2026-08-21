@@ -42,71 +42,19 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Postmark](https://postmarkapp.com/)**  
-
-  Transactional-first email service renowned for exceptional deliverability, speed, message streams, and developer-friendly APIs — ideal for critical application emails.
-
-
-
-- **[SendGrid (Twilio)](https://sendgrid.com/)**  
-
-  High-volume email platform with robust APIs, marketing + transactional capabilities, extensive integrations, and enterprise-grade deliverability tools.
-
-
-
-- **[Mailgun](https://www.mailgun.com/)**  
-
-  Flexible email API and SMTP service strong in validation, routing, analytics, and inbound parsing — popular with engineering teams.
-
-
-
-- **[SparkPost](https://www.sparkpost.com/)**  
-
-  High-performance email delivery platform focused on large-scale transactional and marketing sends with advanced analytics and deliverability insights.
-
-
-
-- **[MailerSend](https://www.mailersend.com/)**  
-
-  Modern transactional email service with clean APIs, templates, analytics, and EU data residency options.
-
-
-
-- **[Amazon SES](https://aws.amazon.com/ses/)**  
-
-  Highly scalable, low-cost email infrastructure from AWS offering SMTP and API sending — best for high-volume use with custom tooling.
-
-
-
-- **[Resend](https://resend.com/)**  
-
-  Developer-centric transactional email API with excellent DX, React Email support, and modern tooling for SaaS teams.
-
-
-
-- **[Mailjet](https://www.mailjet.com/)**  
-
-  Collaborative email platform supporting both transactional and marketing sends with strong design tools and APIs.
-
-
-
-- **[SMTP2GO](https://www.smtp2go.com/)**  
-
-  Reliable SMTP relay and email delivery service known for simplicity, good support, and solid deliverability.
-
-
-
-- **[Elastic Email](https://elasticemail.com/)**  
-
-  Cost-effective email delivery platform supporting transactional and bulk sending with API and SMTP access.
-
-
-
-- **[SocketLabs](https://www.socketlabs.com/)**  
-
-  Enterprise-focused email delivery with high uptime, advanced features, and strong deliverability management.
+| Platform | Starting Price | Free Tier / Trial Limit | Key Highlights & Description |
+| :--- | :--- | :--- | :--- |
+| **[Postmark](https://postmarkapp.com/)** | $15.00/mo (10,000 emails/mo) | 100 emails/mo (Permanent Developer tier, no credit card required) | Transactional-first service renowned for exceptional deliverability, sub-second latency, message streams, and developer-friendly APIs. |
+| **[SendGrid (Twilio)](https://sendgrid.com/)** | $19.95/mo (Essentials plan, up to 50,000 emails/mo) | 60-day free trial (100 emails/day; permanent free plan retired) | High-volume email infrastructure with robust APIs, marketing + transactional support, dynamic templates, and enterprise deliverability tools. |
+| **[Mailgun](https://www.mailgun.com/)** | $15.00/mo (Basic plan, 10,000 emails/mo) | 100 emails/day (~3,000 emails/mo free forever; max 5 authorized recipients without credit card; 30-day trial for paid plans) | Flexible email API and SMTP service with strong email validation, routing, detailed analytics, and inbound parsing. |
+| **[SparkPost](https://www.sparkpost.com/)** *(Bird Email)* | $15.00/mo (Startup plan, 50,000 emails/mo) | 1,000 emails/mo (capped at 50 emails/day; developer/test tier) | High-performance enterprise email delivery platform focused on large-scale sends with advanced analytics and deliverability insights. |
+| **[MailerSend](https://www.mailersend.com/)** | $7.00/mo (Hobby plan, 5,000 emails/mo) | 500 emails/mo (capped at 100 emails/day; includes 1 domain, 1 API token, 1 webhook) | Modern transactional email service with clean REST APIs, drag-and-drop/HTML templates, analytics, and EU data residency options. |
+| **[Amazon SES](https://aws.amazon.com/ses/)** | $0.10 per 1,000 emails ($0.0001/email pay-as-you-go) | 3,000 emails/mo free for the first 12 months (via AWS Free Tier) | Highly scalable, low-cost raw email infrastructure from AWS offering SMTP and SDK/API sending with flexible IAM security. |
+| **[Resend](https://resend.com/)** | $20.00/mo (Pro plan, 50,000 emails/mo) | 3,000 emails/mo (capped at 100 emails/day; 1 domain, 30 days log retention) | Modern developer-first transactional email API with excellent developer experience, React Email support, and webhooks. |
+| **[Mailjet](https://www.mailjet.com/)** | $17.00/mo (Essential plan, 15,000 emails/mo) | 6,000 emails/mo (capped at 200 emails/day, up to 1,000 contacts, Mailjet footer included) | Collaborative email platform supporting both transactional and marketing campaigns with visual drag-and-drop builder and APIs. |
+| **[SMTP2GO](https://www.smtp2go.com/)** | $15.00/mo (Starter plan, 10,000 emails/mo) | 1,000 emails/mo (capped at 200 emails/day; 5 days activity reporting) | Reliable plug-and-play SMTP relay and API delivery service known for simple setup, solid deliverability, and real-time analytics. |
+| **[Elastic Email](https://elasticemail.com/)** | $19.00/mo (Starter plan, 50,000 emails/mo) | 100 emails/day (~3,000 emails/mo free forever, up to 1,000 contacts) | Cost-effective email platform supporting transactional and bulk sending with HTTP API, SMTP relay, and contact management. |
+| **[SocketLabs](https://www.socketlabs.com/)** | $39.95/mo (Core plan, 40,000 emails/mo) | 30-day free trial (up to 40,000 emails in first month, no credit card required) | Enterprise-grade email delivery engine with StreamScore deliverability algorithms, high uptime, and deep analytics. |
 
 
 
