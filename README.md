@@ -57,6 +57,7 @@ Below is a breakdown of the leading hosted transactional email service providers
 | **[SocketLabs](https://www.socketlabs.com/)** | **~$15M–$25M ARR**<br>*(Bootstrapped Enterprise)* | **$39.95/mo**<br>*(40k emails/mo)* | **30-day free trial**<br>*(40,000 emails in month 1, no CC)* | High-performance delivery infrastructure powered by StreamScore AI deliverability optimization, SLA guarantees, and enterprise compliance. |
 | **[SMTP2GO](https://www.smtp2go.com/)** | **~$10M–$20M ARR**<br>*(Profitable Independent)* | **$15.00/mo**<br>*(10k emails/mo)* | **1,000 emails/mo**<br>*(200 emails/day cap, 5 days log retention)* | Plug-and-play SMTP relay and API engine offering real-time network monitoring, automated DKIM/SPF setups, and 24/7 human customer support. |
 | **[Elastic Email](https://elasticemail.com/)** | **~$5M–$10M ARR**<br>*(Global Infrastructure)* | **$19.00/mo**<br>*(50k emails/mo)* | **100 emails/day** (~3,000/mo)<br>*(Up to 1,000 contacts, basic features)* | Cost-effective transactional and mass email engine featuring HTTP API, SMTP relay, landing page builder, and pay-as-you-go alternatives. |
+| **[Elma](https://elma.sh/)** | **Early stage**<br>*(not disclosed)* | **$5.00/mo**<br>*(7,500 emails/mo)* | **1,000 emails/mo**<br>*(Permanent free plan)* | Email API that keeps transactional sends, marketing campaigns and automation workflows on one contact graph, with deliverability monitoring, custom sending domains and open/click tracking; no overage charges. |
 
 ---
 
